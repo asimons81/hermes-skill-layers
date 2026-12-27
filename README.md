@@ -1,3 +1,5 @@
+![Hermes Skill Layers](docs/banner.png)
+
 # Hermes Skill Layers
 
 Skill Layers preserves an installed skill as a read-only source reference and lets you work in ordinary, writable copies. It can compare a copy with a later version of the installed source, show a reviewable candidate, and publish a new copy after you approve the exact revision and review hash.
